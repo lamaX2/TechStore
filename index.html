@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>TechStore</h1>
+        <p>تسوق أحدث الأجهزة الإلكترونية بسهولة وسرعة</p>
+    </header>
+
+    <!-- قسم المنتجات مع زر تغيير النص -->
+    <section class="products">
+        <h2>منتجاتنا الإلكترونية</h2>
+        <div class="product">
+            <p id="product-name">لابتوب Dell XPS 13</p>
+            <button onclick="changeProduct()">تغيير المنتج</button>
+        </div>
+    </section>
+
+    <!-- قسم جديد: لماذا تختارنا -->
+    <section class="features">
+        <h2>لماذا تختارنا؟</h2>
+        <div class="features-container">
+            <div>
+                <h3>أحدث التقنيات</h3>
+                <p>نقدم أجهزة إلكترونية حديثة بأعلى جودة.</p>
+            </div>
+            <div>
+                <h3>أسعار تنافسية</h3>
+                <p>أفضل الأسعار مع عروض مستمرة.</p>
+            </div>
+            <div>
+                <h3>خدمة سريعة</h3>
+                <p>توصيل سريع وآمن لجميع المدن.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- إنشاء حساب وتسجيل الدخول -->
+    <section class="auth">
+        <div class="form-box" id="signup-box">
+            <h2>إنشاء حساب</h2>
+            <form id="signupForm">
+                <input type="text" id="signupName" placeholder="الاسم">
+                <input type="email" id="signupEmail" placeholder="البريد الإلكتروني">
+                <input type="password" id="signupPassword" placeholder="كلمة المرور">
+                <button type="submit">إنشاء الحساب</button>
+            </form>
+            <p id="signupMessage"></p>
+            <p class="toggle">لديك حساب؟ <span onclick="toggleForms()">تسجيل الدخول</span></p>
+        </div>
+
+        <div class="form-box" id="login-box" style="display:none;">
+            <h2>تسجيل الدخول</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="البريد الإلكتروني">
+                <input type="password" id="loginPassword" placeholder="كلمة المرور">
+                <button type="submit">تسجيل الدخول</button>
+            </form>
+            <p id="loginMessage"></p>
+            <p class="toggle">ليس لديك حساب؟ <span onclick="toggleForms()">إنشاء حساب</span></p>
+        </div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
